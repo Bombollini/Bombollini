@@ -28,7 +28,7 @@ Web Development • Mobile Apps • POS Systems • Business Automation
 ### 🧭 Philosophy of the Day
 
 <!-- PHILOSOPHY_OF_THE_DAY:START -->
-> "Never was anything great achieved without danger." — Niccolo Machiavelli
+> "Observe things as they are and don't pay attention to other people." — Huang Po
 
 _Last updated: 2026-11-28_
 <!-- PHILOSOPHY_OF_THE_DAY:END -->

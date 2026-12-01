@@ -81,9 +81,9 @@ Work delivered through [Codevision](https://codevision.id/portfolio):
 
 ## GitHub stats
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=Bombollini&theme=dark&hide_border=false&include_all_commits=true&count_private=true)
+![GitHub stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Bombollini&theme=github_dark)
 ![GitHub streak](https://streak-stats.demolab.com/?user=Bombollini&theme=dark&hide_border=false)
-![Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Bombollini&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+![Most Used Languages](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Bombollini&theme=github_dark)
 ![Commits per day hour](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Bombollini&theme=github_dark&utcOffset=8)
 
 ## 🧭 Philosophy of the Day

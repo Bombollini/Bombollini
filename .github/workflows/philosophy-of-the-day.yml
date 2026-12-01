@@ -31,8 +31,8 @@ jobs:
             echo "No changes"
             exit 0
           fi
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.name "Muhammad Nur Rizhan Ashari"
+          git config user.email "123151506+Bombollini@users.noreply.github.com"
           git add README.md
           git commit -m "chore: update philosophy of the day"
           git push

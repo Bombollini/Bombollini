@@ -89,7 +89,7 @@ Work delivered through [Codevision](https://codevision.id/portfolio):
 ## 🧭 Philosophy of the Day
 
 <!-- PHILOSOPHY_OF_THE_DAY:START -->
-> "Chase your passion, not your pension." — Denis Waitley
+> "Work out your own salvation. Do not depend on others." — Buddha
 
 _Last updated: 2026-12-01_
 <!-- PHILOSOPHY_OF_THE_DAY:END -->

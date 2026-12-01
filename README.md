@@ -89,7 +89,7 @@ Work delivered through [Codevision](https://codevision.id/portfolio):
 ## 🧭 Philosophy of the Day
 
 <!-- PHILOSOPHY_OF_THE_DAY:START -->
-> "Work out your own salvation. Do not depend on others." — Buddha
+> "When things are a disappointment, try not to be so discouraged." — Carol Burnett
 
 _Last updated: 2026-12-01_
 <!-- PHILOSOPHY_OF_THE_DAY:END -->

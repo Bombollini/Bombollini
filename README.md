@@ -1,98 +1,99 @@
-<h1 align="center">Hey, I'm Rizhan ⚡</h1>
+![M Nur Rizhan Ashari | Founder & Commissioner, PT Codevision Teknologi Adidaya](src/banner.svg)
 
-<p align="center">
-  Building digital products, helping local businesses grow, and brewing ideas one coffee at a time ☕
-</p>
+# Muhammad Nur Rizhan Ashari
 
-<br>
+**Founder & Commissioner, PT Codevision Teknologi Adidaya — Full-Stack Engineer**
 
-### 🧠 About Me
+I co-founded [Codevision](https://codevision.id), an Indonesian software studio for business systems & AI, and I still write code every day.
 
-- 💼 Freelance developer from Indonesia
-- 🏪 Mostly working with UMKM projects & business digitalization
-- 🚀 Founder of <b>CodeVision Indonesia</b>
-- ☕ Owner of <b>Brewasa Coffee</b>
-- 🛠️ Passionate about crafting modern web & mobile experiences
-- 🌙 Usually coding late at night with music on repeat
+We build the operational systems companies run on: custom apps, web platforms, SaaS products, and WhatsApp automation for local and global clients.
 
-<br>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-muhammad--nur--rizhan--ashari-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-nur-rizhan-ashari-6718451b8)
+[![Website](https://img.shields.io/badge/Website-munra.netlify.app-161204?style=flat-square&logo=googlechrome&logoColor=white)](https://munra.netlify.app)
+[![Email](https://img.shields.io/badge/Email-rizhanmunra@gmail.com-162044?style=flat-square&logo=gmail&logoColor=white)](mailto:rizhanmunra@gmail.com)
 
-### ⚙️ Current Focus
+---
 
-```txt
-Web Development • Mobile Apps • POS Systems • Business Automation
-```
+## What I do
 
-<br>
+- **Founder & Commissioner, PT Codevision Teknologi Adidaya.** I build product architecture and core systems, and lead backend & logic for client systems and our own products.
+- **Full-stack engineer.** TypeScript first: backends with NestJS and Laravel, frontends with Next.js and React, mobile with Flutter, data on PostgreSQL. Also Go (Cosmos SDK) and Python.
+- **Current focus:** RuangKos and Proposigo at Codevision, plus business systems for B2B clients.
 
-### 🧭 Philosophy of the Day
+## Selected work
+
+- **[SkillForge](https://github.com/vugn/skill-forge)**: AI-powered learning platform built on the Internet Computer Protocol (ICP) — personalized learning paths, interactive skill cards, quests, and progress tracking. **2nd place, ICP Hackathon (national).** TypeScript, ICP.
+- **[Bitora Protocol](https://github.com/Bombollini/bto-backend)**: Layer-1 blockchain on Cosmos SDK (Go), with a NestJS backend.
+- **[Bitspace](https://github.com/Bombollini/bitspace)**: AI-assisted task management web app with Gemini integration — team workflows, boards, and smart assistance. TypeScript.
+
+## Recent work at Codevision
+
+Work delivered through [Codevision](https://codevision.id/portfolio):
+
+- **[Kifaa](https://kifaa.id)** (2026): chat-based mobile recruitment app for PT Pasti Bisa Grup. Candidates and companies connect fast, and every profile is verified against a real ID card (KTP).
+- **[Say It Last](https://sayitlast.app)** (2025): zero-knowledge, end-to-end encrypted vault for sensitive messages and digital legacies, released to trusted contacts under conditions the owner sets. Flutter, NestJS, PostgreSQL. Live on the US App Store.
+- **[Ekspor Yuk Mobile App](https://codevision.id/portfolio)** (2024): mobile learning app for export–import business — structured learning materials, practical tools, and community insights.
+- **[Rini Hidayati Jewelry](https://codevision.id/portfolio)** (2026): modern e-commerce platform for exclusive jewelry — collection browsing, custom orders, WhatsApp integration, and product management for the owner.
+- **[Nyanyat Foodies](https://codevision.id/portfolio)** (2026): export-oriented platform introducing South Kalimantan snacks (Kentang Mustofa and more) to global markets.
+- **[Pixeliy](https://codevision.id/portfolio)** (2025): decentralized peer-to-peer communication platform built on the Internet Computer Protocol (ICP) — direct, serverless, censorship-resistant, privacy-first.
+- **[Brewasa](https://codevision.id/portfolio)** (2025): brand website for Brewasa Coffee — products, brand identity, and menu with a clean, conversion-focused experience.
+
+## Products at Codevision
+
+- **[RuangKos](https://ruangkos.com)**: kost (boarding house) management SaaS — automated billing, unique-code payments, WhatsApp reminders, and payment tracking. Live and in production.
+- **[Proposigo](https://proposigo.app)**: interactive greeting pages for birthdays and special moments, made to be sent, not just seen.
+
+## Tech stack
+
+**Languages**
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
+**Frontend & Mobile**
+
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+
+**Backend**
+
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white)
+
+**Data & Infrastructure**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=prisma&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+
+## GitHub stats
+
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=Bombollini&theme=dark&hide_border=false&include_all_commits=true&count_private=true)
+![GitHub streak](https://streak-stats.demolab.com/?user=Bombollini&theme=dark&hide_border=false)
+![Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Bombollini&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+![Commits per day hour](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Bombollini&theme=github_dark&utcOffset=8)
+
+## 🧭 Philosophy of the Day
 
 <!-- PHILOSOPHY_OF_THE_DAY:START -->
 > "Chase your passion, not your pension." — Denis Waitley
 
 _Last updated: 2026-12-01_
 <!-- PHILOSOPHY_OF_THE_DAY:END -->
-<br>
 
-### 🌐 Socials
+## Connect with me
 
-[![TikTok](https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@bombollini)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/rizhan_m/)
-[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/460661471773458442)
-
-<br>
-
-### 🧱 Tech Stack
-
-**Languages & Frameworks**
-
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-**Frontend Development**
-
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![React Router](https://img.shields.io/badge/React%20Router-CA4245?style=for-the-badge&logo=reactrouter&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
-![MUI](https://img.shields.io/badge/MUI-007FFF?style=for-the-badge&logo=mui&logoColor=white)
-![EJS](https://img.shields.io/badge/EJS-90A93A?style=for-the-badge&logo=ejs&logoColor=white)
-
-**Backend Development**
-
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![Apollo GraphQL](https://img.shields.io/badge/Apollo%20GraphQL-311C87?style=for-the-badge&logo=apollographql&logoColor=white)
-
-**Mobile Development**
-
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-
-**Databases**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
-
-**DevOps & Hosting**
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
-
-**Design Tools**
-
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![Capcut](https://img.shields.io/badge/After%20Effects-9999FF?style=for-the-badge&logo=adobeaftereffects&logoColor=white)
-![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white)
+Open to B2B projects through Codevision: rizhan@codevision.id · [codevision.id](https://codevision.id)

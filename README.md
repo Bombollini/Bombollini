@@ -89,7 +89,7 @@ Work delivered through [Codevision](https://codevision.id/portfolio):
 ## 🧭 Philosophy of the Day
 
 <!-- PHILOSOPHY_OF_THE_DAY:START -->
-> "When things are a disappointment, try not to be so discouraged." — Carol Burnett
+> "There exists only the present instant; a Now which always and without end is itself new." — Meister Eckhart
 
 _Last updated: 2026-12-01_
 <!-- PHILOSOPHY_OF_THE_DAY:END -->

@@ -89,9 +89,9 @@ Work delivered through [Codevision](https://codevision.id/portfolio):
 ## 🧭 Philosophy of the Day
 
 <!-- PHILOSOPHY_OF_THE_DAY:START -->
-> "There exists only the present instant; a Now which always and without end is itself new." — Meister Eckhart
+> "Live as if you were to die tomorrow. Learn as if you were to live forever." — Mahatma Gandhi
 
-_Last updated: 2026-12-01_
+_Last updated: 2026-12-02_
 <!-- PHILOSOPHY_OF_THE_DAY:END -->
 
 ## Connect with me

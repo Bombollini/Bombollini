@@ -89,9 +89,9 @@ Work delivered through [Codevision](https://codevision.id/portfolio):
 ## 🧭 Philosophy of the Day
 
 <!-- PHILOSOPHY_OF_THE_DAY:START -->
-> "Live as if you were to die tomorrow. Learn as if you were to live forever." — Mahatma Gandhi
+> "You can't stay in your corner of the Forest waiting for others to come to you. You have to go to them sometimes." — A.A. Milne
 
-_Last updated: 2026-12-02_
+_Last updated: 2026-12-03_
 <!-- PHILOSOPHY_OF_THE_DAY:END -->
 
 ## Connect with me

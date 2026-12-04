@@ -89,9 +89,9 @@ Work delivered through [Codevision](https://codevision.id/portfolio):
 ## 🧭 Philosophy of the Day
 
 <!-- PHILOSOPHY_OF_THE_DAY:START -->
-> "You can't stay in your corner of the Forest waiting for others to come to you. You have to go to them sometimes." — A.A. Milne
+> "Do not fear failure but rather fear not trying." — Roy T. Bennett
 
-_Last updated: 2026-12-03_
+_Last updated: 2026-12-04_
 <!-- PHILOSOPHY_OF_THE_DAY:END -->
 
 ## Connect with me

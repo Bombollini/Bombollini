@@ -89,9 +89,9 @@ Work delivered through [Codevision](https://codevision.id/portfolio):
 ## 🧭 Philosophy of the Day
 
 <!-- PHILOSOPHY_OF_THE_DAY:START -->
-> "Do not fear failure but rather fear not trying." — Roy T. Bennett
+> "To create more positive results in your life, replace 'if only' with 'next time'." — Celestine Chua
 
-_Last updated: 2026-12-04_
+_Last updated: 2026-12-05_
 <!-- PHILOSOPHY_OF_THE_DAY:END -->
 
 ## Connect with me

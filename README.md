@@ -89,9 +89,9 @@ Work delivered through [Codevision](https://codevision.id/portfolio):
 ## 🧭 Philosophy of the Day
 
 <!-- PHILOSOPHY_OF_THE_DAY:START -->
-> "To create more positive results in your life, replace 'if only' with 'next time'." — Celestine Chua
+> "Spend eighty percent of your time focusing on the opportunities of tomorrow rather than the problems of yesterday." — Brian Tracy
 
-_Last updated: 2026-12-05_
+_Last updated: 2026-12-06_
 <!-- PHILOSOPHY_OF_THE_DAY:END -->
 
 ## Connect with me

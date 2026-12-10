@@ -89,9 +89,9 @@ Work delivered through [Codevision](https://codevision.id/portfolio):
 ## 🧭 Philosophy of the Day
 
 <!-- PHILOSOPHY_OF_THE_DAY:START -->
-> "Spend eighty percent of your time focusing on the opportunities of tomorrow rather than the problems of yesterday." — Brian Tracy
+> "A man is great not because he hasn't failed; a man is great because failure hasn't stopped him." — Confucius
 
-_Last updated: 2026-12-06_
+_Last updated: 2026-12-10_
 <!-- PHILOSOPHY_OF_THE_DAY:END -->
 
 ## Connect with me

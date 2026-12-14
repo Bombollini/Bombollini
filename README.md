@@ -89,9 +89,9 @@ Work delivered through [Codevision](https://codevision.id/portfolio):
 ## 🧭 Philosophy of the Day
 
 <!-- PHILOSOPHY_OF_THE_DAY:START -->
-> "To become what you are not, behave as you do not." — T.S. Eliot
+> "Fools read fast. Geniuses reread." — Maxime Lagace
 
-_Last updated: 2026-12-13_
+_Last updated: 2026-12-14_
 <!-- PHILOSOPHY_OF_THE_DAY:END -->
 
 ## Connect with me

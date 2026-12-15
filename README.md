@@ -89,9 +89,9 @@ Work delivered through [Codevision](https://codevision.id/portfolio):
 ## 🧭 Philosophy of the Day
 
 <!-- PHILOSOPHY_OF_THE_DAY:START -->
-> "Fools read fast. Geniuses reread." — Maxime Lagace
+> "No problem can be solved from the same level of consciousness that created it." — Albert Einstein
 
-_Last updated: 2026-12-14_
+_Last updated: 2026-12-15_
 <!-- PHILOSOPHY_OF_THE_DAY:END -->
 
 ## Connect with me

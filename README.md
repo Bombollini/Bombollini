@@ -89,7 +89,7 @@ Work delivered through [Codevision](https://codevision.id/portfolio):
 ## 🧭 Philosophy of the Day
 
 <!-- PHILOSOPHY_OF_THE_DAY:START -->
-> "Make yourself so useful to other people, that they think you are irreplaceable." — Og Mandino
+> "Obstacles are those frightful things you see when you take your eyes off your goals." — Sydney Smith
 
 _Last updated: 2026-12-16_
 <!-- PHILOSOPHY_OF_THE_DAY:END -->

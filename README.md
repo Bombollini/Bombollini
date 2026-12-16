@@ -89,9 +89,9 @@ Work delivered through [Codevision](https://codevision.id/portfolio):
 ## 🧭 Philosophy of the Day
 
 <!-- PHILOSOPHY_OF_THE_DAY:START -->
-> "No problem can be solved from the same level of consciousness that created it." — Albert Einstein
+> "Make yourself so useful to other people, that they think you are irreplaceable." — Og Mandino
 
-_Last updated: 2026-12-15_
+_Last updated: 2026-12-16_
 <!-- PHILOSOPHY_OF_THE_DAY:END -->
 
 ## Connect with me

@@ -89,9 +89,9 @@ Work delivered through [Codevision](https://codevision.id/portfolio):
 ## 🧭 Philosophy of the Day
 
 <!-- PHILOSOPHY_OF_THE_DAY:START -->
-> "Obstacles are those frightful things you see when you take your eyes off your goals." — Sydney Smith
+> "We tend to live up to our expectations." — Earl Nightingale
 
-_Last updated: 2026-12-16_
+_Last updated: 2026-12-17_
 <!-- PHILOSOPHY_OF_THE_DAY:END -->
 
 ## Connect with me

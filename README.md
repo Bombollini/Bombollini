@@ -89,9 +89,9 @@ Work delivered through [Codevision](https://codevision.id/portfolio):
 ## 🧭 Philosophy of the Day
 
 <!-- PHILOSOPHY_OF_THE_DAY:START -->
-> "We tend to live up to our expectations." — Earl Nightingale
+> "The key to success is emotional stability." — Warren Buffett
 
-_Last updated: 2026-12-17_
+_Last updated: 2026-12-18_
 <!-- PHILOSOPHY_OF_THE_DAY:END -->
 
 ## Connect with me

@@ -89,9 +89,9 @@ Work delivered through [Codevision](https://codevision.id/portfolio):
 ## 🧭 Philosophy of the Day
 
 <!-- PHILOSOPHY_OF_THE_DAY:START -->
-> "The key to success is emotional stability." — Warren Buffett
+> "An intelligent person hires people who are more intelligent than he is." — Robert Kiyosaki
 
-_Last updated: 2026-12-18_
+_Last updated: 2026-12-19_
 <!-- PHILOSOPHY_OF_THE_DAY:END -->
 
 ## Connect with me

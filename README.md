@@ -89,9 +89,9 @@ Work delivered through [Codevision](https://codevision.id/portfolio):
 ## 🧭 Philosophy of the Day
 
 <!-- PHILOSOPHY_OF_THE_DAY:START -->
-> "An intelligent person hires people who are more intelligent than he is." — Robert Kiyosaki
+> "When you are content to be simply yourself and don't compare or compete, everybody will respect you." — Lao Tzu
 
-_Last updated: 2026-12-19_
+_Last updated: 2026-12-20_
 <!-- PHILOSOPHY_OF_THE_DAY:END -->
 
 ## Connect with me

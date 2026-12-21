@@ -89,9 +89,9 @@ Work delivered through [Codevision](https://codevision.id/portfolio):
 ## 🧭 Philosophy of the Day
 
 <!-- PHILOSOPHY_OF_THE_DAY:START -->
-> "When you are content to be simply yourself and don't compare or compete, everybody will respect you." — Lao Tzu
+> "If you want to be happy, set a goal that commands your thoughts, liberates your energy, and inspires your hopes." — Andrew Carnegie
 
-_Last updated: 2026-12-20_
+_Last updated: 2026-12-21_
 <!-- PHILOSOPHY_OF_THE_DAY:END -->
 
 ## Connect with me

@@ -89,9 +89,9 @@ Work delivered through [Codevision](https://codevision.id/portfolio):
 ## 🧭 Philosophy of the Day
 
 <!-- PHILOSOPHY_OF_THE_DAY:START -->
-> "If you want to be happy, set a goal that commands your thoughts, liberates your energy, and inspires your hopes." — Andrew Carnegie
+> "No matter what happens, always be yourself." — Dale Carnegie
 
-_Last updated: 2026-12-21_
+_Last updated: 2026-12-22_
 <!-- PHILOSOPHY_OF_THE_DAY:END -->
 
 ## Connect with me

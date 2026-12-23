@@ -89,9 +89,9 @@ Work delivered through [Codevision](https://codevision.id/portfolio):
 ## 🧭 Philosophy of the Day
 
 <!-- PHILOSOPHY_OF_THE_DAY:START -->
-> "No matter what happens, always be yourself." — Dale Carnegie
+> "Stuff your eyes with wonder... live as if you'd drop dead in ten seconds. See the world. It's more fantastic than any dream made or paid for in factories." — Ray Bradbury
 
-_Last updated: 2026-12-22_
+_Last updated: 2026-12-23_
 <!-- PHILOSOPHY_OF_THE_DAY:END -->
 
 ## Connect with me

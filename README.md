@@ -89,9 +89,9 @@ Work delivered through [Codevision](https://codevision.id/portfolio):
 ## 🧭 Philosophy of the Day
 
 <!-- PHILOSOPHY_OF_THE_DAY:START -->
-> "Don't stumble over something that's behind you." — Steve Harvey
+> "A warrior does not give up what he loves, he finds the love in what he does." — Dan Millman
 
-_Last updated: 2026-12-24_
+_Last updated: 2026-12-25_
 <!-- PHILOSOPHY_OF_THE_DAY:END -->
 
 ## Connect with me

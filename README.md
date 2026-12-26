@@ -89,9 +89,9 @@ Work delivered through [Codevision](https://codevision.id/portfolio):
 ## 🧭 Philosophy of the Day
 
 <!-- PHILOSOPHY_OF_THE_DAY:START -->
-> "A warrior does not give up what he loves, he finds the love in what he does." — Dan Millman
+> "Success is about creating value." — Candice Carpenter
 
-_Last updated: 2026-12-25_
+_Last updated: 2026-12-26_
 <!-- PHILOSOPHY_OF_THE_DAY:END -->
 
 ## Connect with me

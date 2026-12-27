@@ -89,9 +89,9 @@ Work delivered through [Codevision](https://codevision.id/portfolio):
 ## 🧭 Philosophy of the Day
 
 <!-- PHILOSOPHY_OF_THE_DAY:START -->
-> "Success is about creating value." — Candice Carpenter
+> "The significance of life is living." — Jiddu Krishnamurti
 
-_Last updated: 2026-12-26_
+_Last updated: 2026-12-27_
 <!-- PHILOSOPHY_OF_THE_DAY:END -->
 
 ## Connect with me

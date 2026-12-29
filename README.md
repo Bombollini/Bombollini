@@ -89,9 +89,9 @@ Work delivered through [Codevision](https://codevision.id/portfolio):
 ## 🧭 Philosophy of the Day
 
 <!-- PHILOSOPHY_OF_THE_DAY:START -->
-> "The significance of life is living." — Jiddu Krishnamurti
+> "Children are our greatest natural resource." — Herbert Hoover
 
-_Last updated: 2026-12-27_
+_Last updated: 2026-12-29_
 <!-- PHILOSOPHY_OF_THE_DAY:END -->
 
 ## Connect with me

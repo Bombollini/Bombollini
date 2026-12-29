@@ -89,7 +89,7 @@ Work delivered through [Codevision](https://codevision.id/portfolio):
 ## 🧭 Philosophy of the Day
 
 <!-- PHILOSOPHY_OF_THE_DAY:START -->
-> "Children are our greatest natural resource." — Herbert Hoover
+> "Be confident, not certain." — Eleanor Roosevelt
 
 _Last updated: 2026-12-29_
 <!-- PHILOSOPHY_OF_THE_DAY:END -->

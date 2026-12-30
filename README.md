@@ -89,9 +89,9 @@ Work delivered through [Codevision](https://codevision.id/portfolio):
 ## 🧭 Philosophy of the Day
 
 <!-- PHILOSOPHY_OF_THE_DAY:START -->
-> "Be confident, not certain." — Eleanor Roosevelt
+> "Every man's work, whether it be literature or music or pictures or architecture or anything else, is always a portrait of himself." — Samuel Butler
 
-_Last updated: 2026-12-29_
+_Last updated: 2026-12-30_
 <!-- PHILOSOPHY_OF_THE_DAY:END -->
 
 ## Connect with me

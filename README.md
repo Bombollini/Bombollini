@@ -89,9 +89,9 @@ Work delivered through [Codevision](https://codevision.id/portfolio):
 ## 🧭 Philosophy of the Day
 
 <!-- PHILOSOPHY_OF_THE_DAY:START -->
-> "Every man's work, whether it be literature or music or pictures or architecture or anything else, is always a portrait of himself." — Samuel Butler
+> "If you do what you've always done, you'll get what you've always gotten." — Tony Robbins
 
-_Last updated: 2026-12-30_
+_Last updated: 2026-12-31_
 <!-- PHILOSOPHY_OF_THE_DAY:END -->
 
 ## Connect with me

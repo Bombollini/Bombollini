@@ -89,9 +89,9 @@ Work delivered through [Codevision](https://codevision.id/portfolio):
 ## 🧭 Philosophy of the Day
 
 <!-- PHILOSOPHY_OF_THE_DAY:START -->
-> "If you do what you've always done, you'll get what you've always gotten." — Tony Robbins
+> "The only way to entertain some folks is to listen to them." — David Brinkley
 
-_Last updated: 2026-12-31_
+_Last updated: 2027-01-01_
 <!-- PHILOSOPHY_OF_THE_DAY:END -->
 
 ## Connect with me
